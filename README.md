@@ -1,4 +1,4 @@
-# Lifeline 🚑
+![LifeLine](.github/social-preview.png)
 
 Lifeline is an all-in-one healthcare and emergency dispatch platform designed to provide instant access to medical services. From emergency ambulance requests to scheduled doctor consultations, pharmacy delivery, and IoT hardware integration, Lifeline is built for speed, safety, and a premium user experience.
 
